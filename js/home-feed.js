@@ -35,7 +35,7 @@
   function renderNews() {
     const box = document.getElementById("latest-news");
     if (!box) return;
-    const en = (typeof localStorage !== "undefined" && (function () { try { return localStorage.getItem("site_lang") === "en"; } catch (e) { return false; } })());
+    const en = (typeof localStorage !== "undefined" && (function () { try { return localStorage.getItem("site_lang") !== "ko"; } catch (e) { return true; } })());
     const empty = () => { box.innerHTML = `<p class="feed-empty">${esc(tr("news_empty"))}</p>`; };
     loadNews().then((posts) => {
       if (!posts.length) return empty();

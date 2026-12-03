@@ -40,7 +40,7 @@ Object.assign(translations.en, {
 
 /* footer_addr 는 줄바꿈(<br>)이 필요하므로 언어 변경 시 innerHTML 로 다시 적용 */
 function applyHtmlKeys() {
-  const lang = localStorage.getItem("site_lang") || "ko";
+  const lang = localStorage.getItem("site_lang") || "en";
   document.querySelectorAll('[data-i18n="footer_addr"]').forEach(el => {
     el.innerHTML = translations[lang].footer_addr;
   });
