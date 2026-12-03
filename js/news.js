@@ -30,7 +30,7 @@
   const CATS = ["award", "publication", "conference", "life"];
   const esc = (s) => String(s == null ? "" : s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
   const tr = (k) => (typeof getTrans === "function" ? getTrans(k) : k);
-  const lang = () => { try { return localStorage.getItem("site_lang") || "ko"; } catch (e) { return "ko"; } };
+  const lang = () => { try { return localStorage.getItem("site_lang") || "en"; } catch (e) { return "en"; } };
   const pick = (p, key) => (lang() === "en" && p[key + "_en"]) ? p[key + "_en"] : p[key];
 
   let NEWS = null;

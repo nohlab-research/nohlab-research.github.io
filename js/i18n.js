@@ -22,7 +22,7 @@ const translations = {
     // ----------------------------------------------------------------------
     // 2. 홈 페이지 (Home Page)
     // ----------------------------------------------------------------------
-    hero_tagline: "CHONNAM NATIONAL UNIVERSITY · COLLEGE OF PHARMACY",
+    hero_tagline: "CHONNAM\u00a0NATIONAL\u00a0UNIVERSITY\u00a0· COLLEGE\u00a0OF\u00a0PHARMACY",
     hero_title: "사회약학·약물역학 연구실",
     hero_sub: "보건의료 빅데이터와 인과추론으로 의약품의 실제 효과와 안전성을 평가하고, 근거에 기반한 보건의료 정책을 지원합니다.",
     hero_btn1: "연구 분야",
@@ -63,10 +63,10 @@ const translations = {
     role_pi: "전남대학교 약학대학 사회약학/약물역학 조교수",
     pi_position: "조교수",
     pi_affil: "전남대학교 약학대학",
-    pi_bio: "노윤하 교수는 전남대학교 약학대학 사회약학 조교수입니다. 성균관대학교 약학대학에서 학부(PharmD)와 박사(PhD) 과정을 마쳤고, 성균관대학교와 캐나다 McGill 대학교에서 박사후연구원으로 일했습니다. 국민건강보험 자료 등 보건의료 빅데이터와 인과추론 방법으로 의약품의 실제 효과와 안전성을 평가하고, 그 근거가 의약품 허가와 보건의료 정책에 쓰이도록 하는 연구를 하고 있습니다.",
+    pi_bio: "노윤하 교수는 전남대학교 약학대학 사회약학 조교수입니다. 성균관대학교 약학대학에서 학부\u2060(PharmD)와 박사\u2060(PhD) 과정을 마쳤고, 성균관대학교와 캐나다 McGill 대학교에서 박사후연구원으로 일했습니다. 국민건강보험 자료 등 보건의료 빅데이터와 인과추론 방법으로 의약품의 실제 효과와 안전성을 평가하고, 그 근거가 의약품 허가와 보건의료 정책에 쓰이도록 하는 연구를 하고 있습니다.",
     pi_interest_title: "연구 관심 분야",
     pi_kw1: "약물역학",
-    pi_kw2: "실사용증거(RWE)",
+    pi_kw2: "실사용증거\u2060(RWE)",
     pi_kw3: "인과추론",
     pi_kw4: "약물감시",
     pi_kw5: "규제과학",
@@ -127,7 +127,7 @@ const translations = {
     // 6. 연구 분야 페이지 (Research Page)
     // ----------------------------------------------------------------------
     res_diagram_title: "Research",
-    res_diagram_sub: "사회약학 및 약물역학 빅데이터 연구실은 Real-World Data(RWD) 기반의 고도화된 역학 연구 기법을 통해 의약품의 안전성과 유효성을 규명하고, 보건의료 정책 및 규제 의사결정에 필요한 임상적 근거(RWE)를 창출합니다.",
+    res_diagram_sub: "사회약학 및 약물역학 빅데이터 연구실은 Real-World Data(RWD) 기반의 고도화된 역학 연구 기법을 통해 의약품의 안전성과 유효성을 규명하고, 보건의료 정책 및 규제 의사결정에 필요한 임상적 근거\u2060(RWE)를 창출합니다.",
     res_diagram_hub: "Noh Lab",
 
     // 연구 네트워크 중앙
@@ -140,8 +140,8 @@ const translations = {
 
     topic1_full: "만성·희귀질환 약물치료 평가",
     topic1_d: "당뇨병 등 만성질환과 희귀·난치질환, 여러 약을 함께 복용하는 노인에서 신약과 기존 치료의 실제 효과와 안전성을 비교합니다.",
-    topic1_kw1: "당뇨병·비만 신약(GLP-1 수용체 작용제 등)",
-    topic1_kw2: "희귀·난치질환(중증근무력증 등)",
+    topic1_kw1: "당뇨병·비만 신약\u2060(GLP-1 수용체 작용제 등)",
+    topic1_kw2: "희귀·난치질환\u2060(중증근무력증 등)",
     topic1_kw3: "노인 다제약물",
     topic1_kw4: "비교효과·안전성 연구",
     topic1_ref1: "GLP-1 수용체 작용제와 위식도역류질환 (Annals of Internal Medicine, 2025)",
@@ -181,7 +181,7 @@ const translations = {
 
     topic4_full: "규제과학·보건의료정책",
     topic4_d: "실사용 근거의 허가·급여 활용, 의약품 정보와 제도, 보건사업의 효과를 평가해 근거 기반 보건의료 정책 수립을 지원합니다.",
-    topic4_kw1: "실사용데이터·실사용증거(RWD·RWE)의 규제 활용",
+    topic4_kw1: "실사용데이터·실사용증거\u2060(RWD·RWE)의 규제 활용",
     topic4_kw2: "의약품 허가·라벨",
     topic4_kw3: "급여·접근성",
     topic4_kw4: "보건의료정책·제도",
@@ -220,7 +220,7 @@ const translations = {
     // ----------------------------------------------------------------------
     // 2. Home Page
     // ----------------------------------------------------------------------
-    hero_tagline: "CHONNAM NATIONAL UNIVERSITY · COLLEGE OF PHARMACY",
+    hero_tagline: "CHONNAM\u00a0NATIONAL\u00a0UNIVERSITY\u00a0· COLLEGE\u00a0OF\u00a0PHARMACY",
     hero_title: "Social Pharmacy & Pharmacoepidemiology Lab",
     hero_sub: "Generating real-world evidence on the safety and effectiveness of medicines to inform better health policy.",
     hero_btn1: "Research Areas",
@@ -408,7 +408,7 @@ const translations = {
 function getTrans(key) {
 
   const lang =
-    localStorage.getItem("site_lang") || "ko";
+    localStorage.getItem("site_lang") || "en";
 
   return (
     translations[lang]?.[key] ||
@@ -425,7 +425,7 @@ function getTrans(key) {
 document.addEventListener("DOMContentLoaded", () => {
 
   const currentLang =
-    localStorage.getItem("site_lang") || "ko";
+    localStorage.getItem("site_lang") || "en";
 
   setLanguage(currentLang);
 
