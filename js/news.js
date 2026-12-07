@@ -20,7 +20,7 @@
      ]
    }
 
-   category 는 아래 네 가지 중 하나:
+   category 는 아래 네 가지 중 하나 (두 가지면 ["conference", "award"] 처럼 목록으로):
      award       = 수상·선정 (수상, 장학, 연구과제 선정)
      publication = 논문 게재
      conference  = 학회·발표
@@ -31,6 +31,7 @@
   const esc = (s) => String(s == null ? "" : s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
   const tr = (k) => (typeof getTrans === "function" ? getTrans(k) : k);
   const lang = () => { try { return localStorage.getItem("site_lang") || "en"; } catch (e) { return "en"; } };
+  const catsOf = (p) => (Array.isArray(p.category) ? p.category : [p.category]).filter((c) => CATS.includes(c));
   const pick = (p, key) => (lang() === "en" && p[key + "_en"]) ? p[key + "_en"] : p[key];
 
   let NEWS = null;
@@ -48,7 +49,7 @@
   function renderFilters(list) {
     const bar = document.getElementById("news-filters");
     if (!bar) return;
-    const count = (c) => (c === "all" ? list.length : list.filter((p) => p.category === c).length);
+    const count = (c) => (c === "all" ? list.length : list.filter((p) => catsOf(p).includes(c)).length);
     bar.innerHTML = ["all", ...CATS].map((c) =>
       `<button type="button" class="news-filter${c === current ? " active" : ""}" data-cat="${c}" aria-pressed="${c === current}">${esc(tr("news_cat_" + c))}<span class="news-filter-count">${count(c)}</span></button>`
     ).join("");
@@ -74,13 +75,13 @@
     const thumbs = imgs.length > 1
       ? `<div class="news-thumbs">${imgs.map((src, i) => `<button type="button" class="news-thumb${i === 0 ? " active" : ""}${isVid(src) ? " news-thumb-video" : ""}" data-src="${esc(src)}" aria-label="${i + 1}"><img src="${esc(isVid(src) ? poster(src) : src)}" alt="" loading="lazy"></button>`).join("")}</div>`
       : "";
-    const cat = CATS.includes(p.category) ? `<span class="news-cat news-cat-${p.category}">${esc(tr("news_cat_" + p.category))}</span>` : "";
+    const cat = catsOf(p).map((c) => `<span class="news-cat news-cat-${c}">${esc(tr("news_cat_" + c))}</span>`).join("");
     return `
       <article class="news-card">
         ${cover}
         ${thumbs}
         <div class="news-body">
-          <div class="news-meta">${cat}<span>${esc(p.date)}</span></div>
+          <div class="news-meta"><span class="news-cats">${cat}</span><span>${esc(p.date)}</span></div>
           <h3>${title}</h3>
           ${pick(p, "body") ? `<p>${esc(pick(p, "body"))}</p>` : ""}
           ${links ? `<div class="news-links">${links}</div>` : ""}
@@ -93,7 +94,7 @@
     if (!box) return;
     load().then((list) => {
       renderFilters(list);
-      const shown = current === "all" ? list : list.filter((p) => p.category === current);
+      const shown = current === "all" ? list : list.filter((p) => catsOf(p).includes(current));
       if (!shown.length) {
         box.innerHTML = `<p class="feed-empty">${esc(tr("news_empty"))}</p>`;
         return;

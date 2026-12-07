@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-04",
+    "category": [
+      "conference",
+      "award"
+    ],
+    "title": "2026 한국사회약학회 후기학술대회 – 포스터 발표 최우수상⁠(김민정 학부생)",
+    "title_en": "2026 KASAP Fall Conference – Best Poster Award (Minjeong Kim, undergraduate student)",
+    "body": "「지역사회 통합돌봄 의료급여 수급자의 잠재적 약물 문제 및 약사 중재 분석」\n축하합니다!🎉",
+    "body_en": "“Potential Drug-Related Problems and Planned Pharmacist Interventions Among Medical Aid Recipients in Community-Based Integrated Care”\nCongratulations!🎉",
+    "images": [
+      "images/news/2026-12-kasap-poster-award/1.jpg",
+      "images/news/2026-12-kasap-poster-award/3.jpg",
+      "images/news/2026-12-kasap-poster-award/4.jpg",
+      "images/news/2026-12-kasap-poster-award/2.jpg"
+    ],
+    "image_fit": "contain"
+  },
+  {
     "date": "2026-10-23",
     "category": "conference",
     "title": "2026 대한약학회 추계 국제학술대회",
@@ -111,6 +129,7 @@
     "body_en": "Featured on the Diabetes Care \"On Air\" podcast (May 2026)",
     "images": [
       "images/news/2026-02-naion-diabetes-care/1.jpg",
+      "images/news/2026-02-naion-diabetes-care/3.jpg",
       "images/news/2026-02-naion-diabetes-care/2.jpg"
     ],
     "image_fit": "contain",
