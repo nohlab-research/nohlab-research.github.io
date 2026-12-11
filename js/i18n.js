@@ -294,7 +294,7 @@ const translations = {
     mem_kmj_name: "Minjeong Kim",
     mem_les_name: "Eunsoo Lew",
     mem_ldm_name: "Damin Lee",
-    mem_lcm_name: "Chanmyeong Lee",
+    mem_lcm_name: "Chan-myeong Lee",
     mem_lje_name: "Jieon Lee",
     mem_lsh_name: "Seunghyun Lim",
     mem_jjw_name: "Jaewon Jeon",
