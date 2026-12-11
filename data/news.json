@@ -1,5 +1,17 @@
 [
   {
+    "date": "2026-12-11",
+    "category": "award",
+    "title": "2026 대한약학회 추계 국제학술대회 - 우수포스터발표상⁠(학부생 이찬명)",
+    "title_en": "2026 PSK Fall International Conference – Outstanding Poster Presentation Award (Chan-myeong Lee, undergraduate student)",
+    "body": "생성형 AI 기반 뇌종양 MRI 데이터 증강 연구 · 축하합니다!🎉",
+    "body_en": "Generative AI data augmentation study for brain tumor MRI · Congratulations!🎉",
+    "images": [
+      "images/news/2026-11-psk-poster-award/1.jpg"
+    ],
+    "image_fit": "contain"
+  },
+  {
     "date": "2026-12-04",
     "category": [
       "conference",
@@ -21,9 +33,9 @@
     "date": "2026-10-23",
     "category": "conference",
     "title": "2026 대한약학회 추계 국제학술대회",
-    "title_en": "2026 Fall International Conference of the Pharmaceutical Society of Korea",
+    "title_en": "2026 PSK Fall International Conference",
     "body": "연구실 포스터 발표 2편 (민지우 석박통합과정생,\n이찬명 학부생)",
-    "body_en": "Two poster presentations by lab members (Jiwoo Min, integrated M.S.–Ph.D. student; Chanmyeong Lee, undergraduate student)",
+    "body_en": "Two poster presentations by lab members (Jiwoo Min, integrated M.S.–Ph.D. student; Chan-myeong Lee, undergraduate student)",
     "images": [
       "images/news/2026-10-psk-fall/1.jpg",
       "images/news/2026-10-psk-fall/2.jpg"
