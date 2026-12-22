@@ -7,7 +7,7 @@ const translations = {
     // ----------------------------------------------------------------------
     // 1. 공통 및 네비게이션 (Common & Navigation)
     // ----------------------------------------------------------------------
-    site_title: "Social Pharmacy & Pharmacoepidemiology Lab",
+    site_title: "Pharmacoepidemiology & Social Pharmacy Lab",
     site_brand_name: "Noh Lab",
     brand_name: "Noh Lab",
     brand_affil: "전남대학교 약학대학",
@@ -23,7 +23,7 @@ const translations = {
     // 2. 홈 페이지 (Home Page)
     // ----------------------------------------------------------------------
     hero_tagline: "CHONNAM\u00a0NATIONAL\u00a0UNIVERSITY\u00a0· COLLEGE\u00a0OF\u00a0PHARMACY",
-    hero_title: "사회약학·약물역학 연구실",
+    hero_title: "약물역학·사회약학 연구실",
     hero_sub: "보건의료 빅데이터와 인과추론으로 의약품의 실제 효과와 안전성을 평가하고, 근거에 기반한 보건의료 정책을 지원합니다.",
     hero_btn1: "연구 분야",
     hero_btn2: "Contact Us",
@@ -55,7 +55,7 @@ const translations = {
     // ----------------------------------------------------------------------
     mem_site_title: "Members | Noh Lab",
     mem_page_title: "Members",
-    mem_page_sub: "사회약학 및 약물역학 빅데이터 연구실 연구진 소개입니다.",
+    mem_page_sub: "약물역학 및 사회약학 빅데이터 연구실 연구진 소개입니다.",
     mem_prof_name: "노윤하 교수",
     mem_prof_role: "조교수",
     pi_name: "노윤하 교수",
@@ -127,7 +127,7 @@ const translations = {
     // 6. 연구 분야 페이지 (Research Page)
     // ----------------------------------------------------------------------
     res_diagram_title: "Research",
-    res_diagram_sub: "사회약학 및 약물역학 빅데이터 연구실은 Real-World Data(RWD) 기반의 고도화된 역학 연구 기법을 통해 의약품의 안전성과 유효성을 규명하고, 보건의료 정책 및 규제 의사결정에 필요한 임상적 근거\u2060(RWE)를 창출합니다.",
+    res_diagram_sub: "약물역학을 중심으로, 보건의료 빅데이터와 인과추론 방법론을 활용해 의약품의 실제 효과와 안전성을 평가하고 그 근거를 규제·보건의료 정책으로 연결합니다.",
     res_diagram_hub: "Noh Lab",
 
     // 연구 네트워크 중앙
@@ -205,7 +205,7 @@ const translations = {
     // ----------------------------------------------------------------------
     // 1. Common & Navigation
     // ----------------------------------------------------------------------
-    site_title: "Social Pharmacy & Pharmacoepidemiology Lab",
+    site_title: "Pharmacoepidemiology & Social Pharmacy Lab",
     site_brand_name: "Noh Lab",
     brand_name: "Noh Lab",
     brand_affil: "Chonnam National University College of Pharmacy",
@@ -221,7 +221,7 @@ const translations = {
     // 2. Home Page
     // ----------------------------------------------------------------------
     hero_tagline: "CHONNAM\u00a0NATIONAL\u00a0UNIVERSITY\u00a0· COLLEGE\u00a0OF\u00a0PHARMACY",
-    hero_title: "Social Pharmacy & Pharmacoepidemiology Lab",
+    hero_title: "Pharmacoepidemiology & Social Pharmacy Lab",
     hero_sub: "Generating real-world evidence on the safety and effectiveness of medicines to inform better health policy.",
     hero_btn1: "Research Areas",
     hero_btn2: "Contact Us",
@@ -253,7 +253,7 @@ const translations = {
     // ----------------------------------------------------------------------
     mem_site_title: "Members | Noh Lab",
     mem_page_title: "Members",
-    mem_page_sub: "Meet the team of Social Pharmacy & Pharmacoepidemiology Lab.",
+    mem_page_sub: "Meet the team of Pharmacoepidemiology & Social Pharmacy Lab.",
     mem_prof_name: "Prof. Yunha Noh",
     mem_prof_role: "Assistant Professor",
     pi_name: "Prof. Yunha Noh",
@@ -325,7 +325,7 @@ const translations = {
     // 6. Research Page
     // ----------------------------------------------------------------------
     res_diagram_title: "Research",
-    res_diagram_sub: "The Social Pharmacy & Big Data Pharmacoepidemiology Laboratory investigates drug safety and effectiveness using advanced epidemiological methods on Real-World Data (RWD), generating Real-World Evidence (RWE) to inform healthcare decisions and regulatory policy.",
+    res_diagram_sub: "Pharmacoepidemiology is at the core of our research: using healthcare big data and causal inference methods, we evaluate the real-world effectiveness and safety of medicines and translate this evidence into regulatory and health policy.",
     res_diagram_hub: "Noh Lab",
 
     // Research Network Central
