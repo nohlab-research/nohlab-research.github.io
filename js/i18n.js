@@ -127,7 +127,7 @@ const translations = {
     // 6. 연구 분야 페이지 (Research Page)
     // ----------------------------------------------------------------------
     res_diagram_title: "Research",
-    res_diagram_sub: "약물역학을 중심으로, 보건의료 빅데이터와 인과추론 방법론을 활용해 의약품의 실제 효과와 안전성을 평가하고 그 근거를 규제·보건의료 정책으로 연결합니다.",
+    res_diagram_sub: "약물역학 및 사회약학 빅데이터 연구실은 Real-World Data(RWD) 기반의 고도화된 역학 연구 기법을 통해 의약품의 안전성과 유효성을 규명하고, 보건의료 정책 및 규제 의사결정에 필요한 임상적 근거\u2060(RWE)를 창출합니다.",
     res_diagram_hub: "Noh Lab",
 
     // 연구 네트워크 중앙
@@ -325,7 +325,7 @@ const translations = {
     // 6. Research Page
     // ----------------------------------------------------------------------
     res_diagram_title: "Research",
-    res_diagram_sub: "Pharmacoepidemiology is at the core of our research: using healthcare big data and causal inference methods, we evaluate the real-world effectiveness and safety of medicines and translate this evidence into regulatory and health policy.",
+    res_diagram_sub: "The Pharmacoepidemiology & Social Pharmacy Lab investigates drug safety and effectiveness using advanced epidemiological methods on Real-World Data (RWD), generating Real-World Evidence (RWE) to inform healthcare decisions and regulatory policy.",
     res_diagram_hub: "Noh Lab",
 
     // Research Network Central
