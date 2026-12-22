@@ -7,7 +7,7 @@ const translations = {
     // ----------------------------------------------------------------------
     // 1. 공통 및 네비게이션 (Common & Navigation)
     // ----------------------------------------------------------------------
-    site_title: "Social Pharmacy & Pharmacoepidemiology Lab",
+    site_title: "Pharmacoepidemiology & Social Pharmacy Lab",
     site_brand_name: "Noh Lab",
     brand_name: "Noh Lab",
     brand_affil: "전남대학교 약학대학",
@@ -23,7 +23,7 @@ const translations = {
     // 2. 홈 페이지 (Home Page)
     // ----------------------------------------------------------------------
     hero_tagline: "CHONNAM\u00a0NATIONAL\u00a0UNIVERSITY\u00a0· COLLEGE\u00a0OF\u00a0PHARMACY",
-    hero_title: "사회약학·약물역학 연구실",
+    hero_title: "약물역학·사회약학 연구실",
     hero_sub: "보건의료 빅데이터와 인과추론으로 의약품의 실제 효과와 안전성을 평가하고, 근거에 기반한 보건의료 정책을 지원합니다.",
     hero_btn1: "연구 분야",
     hero_btn2: "Contact Us",
@@ -55,15 +55,15 @@ const translations = {
     // ----------------------------------------------------------------------
     mem_site_title: "Members | Noh Lab",
     mem_page_title: "Members",
-    mem_page_sub: "사회약학 및 약물역학 빅데이터 연구실 연구진 소개입니다.",
+    mem_page_sub: "약물역학 및 사회약학 빅데이터 연구실 연구진 소개입니다.",
     mem_prof_name: "노윤하 교수",
     mem_prof_role: "조교수",
     pi_name: "노윤하 교수",
     pi_fullname: "노윤하 교수 (Yunha Noh, PharmD, PhD)",
-    role_pi: "전남대학교 약학대학 사회약학/약물역학 조교수",
+    role_pi: "전남대학교 약학대학 조교수",
     pi_position: "조교수",
     pi_affil: "전남대학교 약학대학",
-    pi_bio: "노윤하 교수는 전남대학교 약학대학 사회약학 조교수입니다. 성균관대학교 약학대학에서 학부\u2060(PharmD)와 박사\u2060(PhD) 과정을 마쳤고, 성균관대학교와 캐나다 McGill 대학교에서 박사후연구원으로 일했습니다. 국민건강보험 자료 등 보건의료 빅데이터와 인과추론 방법으로 의약품의 실제 효과와 안전성을 평가하고, 그 근거가 의약품 허가와 보건의료 정책에 쓰이도록 하는 연구를 하고 있습니다.",
+    pi_bio: "노윤하 교수는 전남대학교 약학대학 조교수입니다. 성균관대학교 약학대학에서 학부\u2060(PharmD)와 박사\u2060(PhD) 과정을 마쳤고, 성균관대학교와 캐나다 McGill 대학교에서 박사후연구원으로 일했습니다. 국민건강보험 자료 등 보건의료 빅데이터와 인과추론 방법으로 의약품의 실제 효과와 안전성을 평가하고, 그 근거가 의약품 허가와 보건의료 정책에 쓰이도록 하는 연구를 하고 있습니다.",
     pi_interest_title: "연구 관심 분야",
     pi_kw1: "약물역학",
     pi_kw2: "실사용증거\u2060(RWE)",
@@ -127,7 +127,7 @@ const translations = {
     // 6. 연구 분야 페이지 (Research Page)
     // ----------------------------------------------------------------------
     res_diagram_title: "Research",
-    res_diagram_sub: "사회약학 및 약물역학 빅데이터 연구실은 Real-World Data(RWD) 기반의 고도화된 역학 연구 기법을 통해 의약품의 안전성과 유효성을 규명하고, 보건의료 정책 및 규제 의사결정에 필요한 임상적 근거\u2060(RWE)를 창출합니다.",
+    res_diagram_sub: "약물역학 및 사회약학 빅데이터 연구실은 Real-World Data(RWD) 기반의 고도화된 역학 연구 기법을 통해 의약품의 안전성과 유효성을 규명하고, 보건의료 정책 및 규제 의사결정에 필요한 임상적 근거\u2060(RWE)를 창출합니다.",
     res_diagram_hub: "Noh Lab",
 
     // 연구 네트워크 중앙
@@ -205,7 +205,7 @@ const translations = {
     // ----------------------------------------------------------------------
     // 1. Common & Navigation
     // ----------------------------------------------------------------------
-    site_title: "Social Pharmacy & Pharmacoepidemiology Lab",
+    site_title: "Pharmacoepidemiology & Social Pharmacy Lab",
     site_brand_name: "Noh Lab",
     brand_name: "Noh Lab",
     brand_affil: "Chonnam National University College of Pharmacy",
@@ -221,7 +221,7 @@ const translations = {
     // 2. Home Page
     // ----------------------------------------------------------------------
     hero_tagline: "CHONNAM\u00a0NATIONAL\u00a0UNIVERSITY\u00a0· COLLEGE\u00a0OF\u00a0PHARMACY",
-    hero_title: "Social Pharmacy & Pharmacoepidemiology Lab",
+    hero_title: "Pharmacoepidemiology & Social Pharmacy Lab",
     hero_sub: "Generating real-world evidence on the safety and effectiveness of medicines to inform better health policy.",
     hero_btn1: "Research Areas",
     hero_btn2: "Contact Us",
@@ -253,7 +253,7 @@ const translations = {
     // ----------------------------------------------------------------------
     mem_site_title: "Members | Noh Lab",
     mem_page_title: "Members",
-    mem_page_sub: "Meet the team of Social Pharmacy & Pharmacoepidemiology Lab.",
+    mem_page_sub: "Meet the team of Pharmacoepidemiology & Social Pharmacy Lab.",
     mem_prof_name: "Prof. Yunha Noh",
     mem_prof_role: "Assistant Professor",
     pi_name: "Prof. Yunha Noh",
@@ -261,7 +261,7 @@ const translations = {
     role_pi: "Assistant Professor, College of Pharmacy, Chonnam National University",
     pi_position: "Assistant Professor",
     pi_affil: "College of Pharmacy · Chonnam National University",
-    pi_bio: "Yunha Noh is an Assistant Professor of Social Pharmacy at the College of Pharmacy, Chonnam National University. She received her PharmD and PhD from the School of Pharmacy, Sungkyunkwan University, and worked as a postdoctoral fellow at Sungkyunkwan University and McGill University in Canada. Her research uses large-scale health data, such as Korea's National Health Insurance claims, and causal inference methods to evaluate the real-world effectiveness and safety of medicines, and to support the use of that evidence in drug approval and health policy.",
+    pi_bio: "Yunha Noh is an Assistant Professor at the College of Pharmacy, Chonnam National University. She received her PharmD and PhD from the School of Pharmacy, Sungkyunkwan University, and worked as a postdoctoral fellow at Sungkyunkwan University and McGill University in Canada. Her research uses large-scale health data, such as Korea's National Health Insurance claims, and causal inference methods to evaluate the real-world effectiveness and safety of medicines, and to support the use of that evidence in drug approval and health policy.",
     pi_interest_title: "Research Interests",
     pi_kw1: "Pharmacoepidemiology",
     pi_kw2: "Real-world evidence (RWE)",
@@ -325,7 +325,7 @@ const translations = {
     // 6. Research Page
     // ----------------------------------------------------------------------
     res_diagram_title: "Research",
-    res_diagram_sub: "The Social Pharmacy & Big Data Pharmacoepidemiology Laboratory investigates drug safety and effectiveness using advanced epidemiological methods on Real-World Data (RWD), generating Real-World Evidence (RWE) to inform healthcare decisions and regulatory policy.",
+    res_diagram_sub: "The Pharmacoepidemiology & Social Pharmacy Lab investigates drug safety and effectiveness using advanced epidemiological methods on Real-World Data (RWD), generating Real-World Evidence (RWE) to inform healthcare decisions and regulatory policy.",
     res_diagram_hub: "Noh Lab",
 
     // Research Network Central
