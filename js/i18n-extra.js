@@ -18,6 +18,7 @@ Object.assign(translations.ko, {
   footer_addr: "광주광역시 북구 용봉로 77<br>전남대학교 약학대학 2호관",
   footer_links: "Links",
   footer_univ: "전남대학교",
+  footer_grad: "전남대학교 대학원",
   footer_pharm: "전남대학교 약학대학",
   footer_bk: "BK21 호남권 미래신약 개발 융합 교육연구단"
 });
@@ -38,6 +39,7 @@ Object.assign(translations.en, {
   footer_addr: "Building 2, 77 Yongbong-ro, Buk-gu<br>Chonnam National University, Gwangju, South Korea",
   footer_links: "Links",
   footer_univ: "Chonnam National University",
+  footer_grad: "Graduate School",
   footer_pharm: "College of Pharmacy",
   footer_bk: "BK21 Honam Future Drug Development Division"
 });
