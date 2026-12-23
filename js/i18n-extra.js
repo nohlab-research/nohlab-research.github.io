@@ -31,7 +31,7 @@ Object.assign(translations.en, {
   mem_researchers: "Researchers",
   pub_total_label: "All Publications",
   footer_lab: "Noh Lab",
-  footer_affil: "College of Pharmacy, Chonnam National University",
+  footer_affil: "College of Pharmacy,<br>Chonnam National University",
   footer_contact: "Contact",
   footer_email: "Email",
   footer_tel: "Tel",
@@ -44,11 +44,13 @@ Object.assign(translations.en, {
   footer_bk: "BK21 Honam Future Drug Development Division"
 });
 
-/* footer_addr 는 줄바꿈(<br>)이 필요하므로 언어 변경 시 innerHTML 로 다시 적용 */
+/* footer_addr, footer_affil 은 줄바꿈(<br>)이 필요하므로 언어 변경 시 innerHTML 로 다시 적용 */
 function applyHtmlKeys() {
   const lang = localStorage.getItem("site_lang") || "en";
-  document.querySelectorAll('[data-i18n="footer_addr"]').forEach(el => {
-    el.innerHTML = translations[lang].footer_addr;
+  ["footer_addr", "footer_affil"].forEach(k => {
+    document.querySelectorAll(`[data-i18n="${k}"]`).forEach(el => {
+      el.innerHTML = translations[lang][k];
+    });
   });
 }
 window.addEventListener("languageChanged", applyHtmlKeys);
