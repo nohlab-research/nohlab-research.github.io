@@ -42,7 +42,13 @@
       "images/news/2026-12-kasap-poster-award/1.jpg",
       "images/news/2026-12-kasap-poster-award/2.jpg"
     ],
-    "image_fit": "contain"
+    "image_fit": "contain",
+    "links": [
+      {
+        "type": "press",
+        "url": "https://www.kpanews.co.kr/news/articleView.html?idxno=550898"
+      }
+    ]
   },
   {
     "date": "2026-10-23",
