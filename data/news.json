@@ -1,5 +1,20 @@
 [
   {
+    "date": "2026-12-22",
+    "category": "life",
+    "title": "2026 송년회 & 마니또",
+    "title_en": "2026 Year-End Party & Secret Santa",
+    "body": "메리 크리스마스 🎄🎁 한 해 동안 감사했습니다.",
+    "body_en": "Merry Christmas 🎄🎁 Thank you for this year.",
+    "images": [
+      "images/news/2026-12-yearend-manito/1.jpg",
+      "images/news/2026-12-yearend-manito/2.mp4",
+      "images/news/2026-12-yearend-manito/3.jpg",
+      "images/news/2026-12-yearend-manito/4.mp4"
+    ],
+    "image_fit": "contain"
+  },
+  {
     "date": "2026-12-11",
     "category": "award",
     "title": "2026 대한약학회 추계 국제학술대회 - 우수포스터발표상⁠(학부생 이찬명)",
