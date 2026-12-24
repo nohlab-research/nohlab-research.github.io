@@ -14,7 +14,7 @@
      (동영상은 .mp4 로 images 목록에 넣고, 같은 이름의 -poster.jpg 를 함께 올림)
      "image_fit": "contain",            (선택) 그림·도표처럼 잘리면 안 되는 사진일 때
      "links": [                         (선택) 본문 아래 작은 바로가기 링크
-       {"type": "press", "url": "https://..."}          → "기사 보기 ↗",
+       {"type": "press", "url": "https://..."}          → "언론 보도 ↗",
        {"type": "paper", "url": "https://doi.org/..."}   → "논문 원문 보기 ↗"
        ("label": "BRIC 보기", "label_en": "BRIC" 처럼 글자를 직접 정할 수도 있음. 본문 줄바꿈은 \n)
      ]
